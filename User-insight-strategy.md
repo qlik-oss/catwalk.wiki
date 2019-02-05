@@ -1,5 +1,8 @@
+
 Prio | What do we want to know? | Why do we want to know? | What signals this?
 -----| ------------------------ | ----------------------- | ------------------
+1 | User data - who are our users | To know who we should support. To understand who we miss out. To see the uptake of the tool | Google analytics data - OS, user agent, language, screen resolution, ...
+2 | What exceptions and bugs occurs in live usage | To improve the user experience. To find bugs in production |  Google analytics - error messages
 3 | Tool performance (time) | To increase user satisfaction |  Test in the dev environment
 4 | How well does the user understand the tool (different concepts) | We would like to give a solution which helps the users in an as good way as possible | Helpfull / not helpfull button on informatin popups
 X | Size of the datamodel    | Understand the user's needs => insight in UX- and performance requirements |  

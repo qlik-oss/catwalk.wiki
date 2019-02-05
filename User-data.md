@@ -9,4 +9,5 @@ Data       | Platform         | Details
 User data  | Google analytics | Basic Google Analytics data such as OS, user agent, language, screen resolution, ...
 Exceptions | Google analytics | Errors and exception reported in the tool
 
+We **don't** collect personal data such as Qlik application content. No such data is sent to either the tool or Google Analytics. 
 
